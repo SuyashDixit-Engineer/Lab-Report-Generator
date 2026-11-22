@@ -24,7 +24,7 @@ from memory_store import lookup_silent_memory, record_experiment_memory
 load_dotenv()
 
 st.set_page_config(
-    page_title="Lab Report Generator | Institutional Academic Suite",
+    page_title="Engineering Lab Report Generator | Institutional Academic Suite",
     page_icon="📄",
     layout="wide",
     initial_sidebar_state="expanded",
