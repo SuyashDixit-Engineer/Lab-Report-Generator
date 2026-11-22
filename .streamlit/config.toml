@@ -1,11 +1,6 @@
 [theme]
-base = "light"
-primaryColor = "#137A73"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F8F7"
-textColor = "#143533"
-font = "sans serif"
-
-[server]
-maxUploadSize = 15
-headless = true
+base = "dark"
+primaryColor = "#D4FF00"
+backgroundColor = "#0B1611"
+secondaryBackgroundColor = "#0E1D16"
+textColor = "#F0F5F2"
