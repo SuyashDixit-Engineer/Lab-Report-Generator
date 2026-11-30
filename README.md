@@ -1,4 +1,4 @@
-# 🧪 Engineering Lab Copilot
+# Engineering Lab Copilot
 
 A GenAI web app that turns raw experiment data into a professional, data-driven lab report
 (PDF + DOCX), with automatic statistics, graphs, department-specific analysis and an AI viva examiner.
